@@ -15,7 +15,11 @@
     "groups": {
       "menu": "Menú",
       "support": "Soporte",
-      "others": "Otros"
+      "others": "Otros",
+      "main": "Main",
+      "management": "Management",
+      "engagement": "Engagement",
+      "system": "System"
     },
     "badges": {
       "new": "nuevo",
@@ -24,7 +28,7 @@
     "items": {
       "dashboard": "Panel",
       "ecommerceHome": "Comercio electrónico",
-      "analytics": "Analítica",
+      "analytics": "Analytics",
       "marketing": "Marketing",
       "crm": "CRM",
       "stocks": "Acciones",
@@ -129,7 +133,17 @@
       "variants02": "Variantes 02",
       "variants03": "Variantes 03",
       "variants04": "Variantes 04",
-      "variants05": "Variantes 05"
+      "variants05": "Variantes 05",
+      "overview": "Overview",
+      "users": "Users",
+      "businesses": "Businesses",
+      "subscriptions": "Subscriptions",
+      "payments": "Payments & Revenue",
+      "pageViews": "Page Views",
+      "enquiries": "Enquiries",
+      "aiCredits": "AI Credits",
+      "adminSettings": "Admin Settings",
+      "customerFeedback": "Customer Feedback"
     },
     "widget": {
       "title": "Panel n.º 1 de Tailwind CSS",

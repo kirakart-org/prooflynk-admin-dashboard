@@ -1,6 +1,6 @@
 import React from "react";
 
-export type MenuType = "main" | "support" | "others";
+export type MenuType = "main" | "management" | "engagement" | "system";
 
 export interface SubItem {
   key: string;

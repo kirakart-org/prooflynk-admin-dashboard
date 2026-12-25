@@ -21,7 +21,7 @@ export default function AppLayout({
     if (isAiRoute) {
       return "flex-1 min-h-0 flex flex-col";
     }
-    return "p-4 mx-auto w-full max-w-(--breakpoint-2xl) md:p-6";
+    return "p-4 mx-auto w-full max-w-(--breakpoint-2xl) bg-[#0B1120] md:p-6";
   };
 
   return (

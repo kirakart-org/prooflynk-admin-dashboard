@@ -1,5 +1,5 @@
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { ThemeProvider } from "@/contexts";
+import { AuthProvider, DateRangeProvider, ThemeProvider } from "@/contexts";
 import { I18nProvider } from "@/i18n";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
@@ -15,7 +15,11 @@ createRoot(document.getElementById("root")!).render(
         <HelmetProvider>
           <I18nProvider>
             <TooltipProvider>
-              <App />
+              <AuthProvider>
+                <DateRangeProvider>
+                  <App />
+                </DateRangeProvider>
+              </AuthProvider>
             </TooltipProvider>
           </I18nProvider>
         </HelmetProvider>

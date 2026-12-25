@@ -1,81 +1,81 @@
 import {
   BoxIcon,
-  CalendarIcon,
+  ChatIcon,
+  DollarIcon,
+  EyeIcon,
+  GearIcon,
+  GroupIcon,
   LayoutGridIcon,
-  ListIcon,
+  MailIcon,
   PageIcon,
   PieChartIcon,
-  PluginIcon,
-  TableIcon,
-  UserCircleIcon,
+  SparkIcon,
 } from "@/icons";
 import type { NavItem } from "./types";
 
 export const navItems: NavItem[] = [
   {
     icon: <LayoutGridIcon className="size-6" />,
-    key: "dashboard",
-    subItems: [{ key: "ecommerceHome", path: "/" }],
+    key: "overview",
+    path: "/overview",
   },
   {
-    icon: <CalendarIcon className="size-6" />,
-    key: "calendar",
-    path: "/calendar",
-  },
-  {
-    icon: <UserCircleIcon className="size-6" />,
-    key: "userProfile",
-    path: "/profile",
-  },
-  {
-    key: "forms",
-    icon: <ListIcon className="size-6" />,
-    subItems: [{ key: "formElements", path: "/form-elements", pro: false }],
-  },
-  {
-    key: "tables",
-    icon: <TableIcon className="size-6" />,
-    subItems: [{ key: "basicTables", path: "/basic-tables", pro: false }],
-  },
-  {
-    key: "pages",
-    icon: <PageIcon className="size-6" />,
-    subItems: [
-      { key: "blankPage", path: "/blank" },
-      { key: "error404", path: "/error-404" },
-    ],
+    icon: <PieChartIcon className="size-6" />,
+    key: "analytics",
+    path: "/analytics",
   },
 ];
 
-export const othersItems: NavItem[] = [
+export const managementItems: NavItem[] = [
   {
-    icon: <PieChartIcon className="size-6" />,
-    key: "charts",
-    subItems: [
-      { key: "lineChart", path: "/line-chart", pro: false },
-      { key: "barChart", path: "/bar-chart", pro: false },
-    ],
+    icon: <GroupIcon className="size-6" />,
+    key: "users",
+    path: "/users",
   },
   {
     icon: <BoxIcon className="size-6" />,
-    key: "uiElements",
-    subItems: [
-      { key: "alerts", path: "/alerts" },
-      { key: "avatar", path: "/avatars" },
-      { key: "badge", path: "/badge" },
-      { key: "buttons", path: "/buttons" },
-      { key: "images", path: "/images" },
-      { key: "videos", path: "/videos" },
-    ],
+    key: "businesses",
+    path: "/businesses",
   },
   {
-    icon: <PluginIcon className="size-6" />,
-    key: "authentication",
-    subItems: [
-      { key: "signIn", path: "/signin", pro: false },
-      { key: "signUp", path: "/signup", pro: false },
-    ],
+    icon: <PageIcon className="size-6" />,
+    key: "subscriptions",
+    path: "/subscriptions",
+  },
+  {
+    icon: <DollarIcon className="size-6" />,
+    key: "payments",
+    path: "/payments",
   },
 ];
 
-export const supportItems: NavItem[] = [];
+export const engagementItems: NavItem[] = [
+  {
+    icon: <EyeIcon className="size-6" />,
+    key: "pageViews",
+    path: "/page-views",
+  },
+  {
+    icon: <MailIcon className="size-6" />,
+    key: "enquiries",
+    path: "/enquiries",
+  },
+  {
+    icon: <ChatIcon className="size-6" />,
+    key: "customerFeedback",
+    path: "/feedback",
+  },
+];
+
+export const systemItems: NavItem[] = [
+  {
+    icon: <SparkIcon className="size-6" />,
+    key: "aiCredits",
+    path: "/ai-credits",
+  },
+  {
+    icon: <GearIcon className="size-6" />,
+    key: "adminSettings",
+    path: "/admin-settings",
+  },
+];
